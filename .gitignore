@@ -1,0 +1,27 @@
+# KiCad backups, local history and lock files
+*-backups/
+.history/
+*.lck
+~*.lck
+*.bak
+*.kicad_sch-bak
+*.kicad_pcb-bak
+_autosave-*
+fp-info-cache
+
+# Per-user KiCad view settings
+*.kicad_prl
+
+# Third-party 3D models (not redistributable, see README)
+hardware/3d_models/
+
+# OS / editor
+.DS_Store
+.vscode/
+
+# Build output
+build/
+
+# Python environment of firmware/tools (uv)
+.venv/
+__pycache__/

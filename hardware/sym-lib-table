@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "infineon_drivers")(type "KiCad")(uri "${KIPRJMOD}/infineon_drivers.kicad_sym")(options "")(descr ""))
+)

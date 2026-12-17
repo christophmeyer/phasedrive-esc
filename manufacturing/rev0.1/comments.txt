@@ -1,0 +1,1 @@
+Do not assemble Faston connectors: J103,J104,J105,J106,J107
